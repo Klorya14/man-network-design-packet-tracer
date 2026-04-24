@@ -47,16 +47,25 @@ Simulation mode is used to analyze packet flow and observe Protocol Data Units (
 The network successfully meets all functional requirements and demonstrates real-world enterprise network behavior.
 
 ## 🖼️ Network Topology
-![Topology](images/topology.png)
+![Topology](images/topology.jpg)
 
 ## 📁 FTP Transfer
-![FTP](images/ftp.png)
+![FTP](images/ftp.jpg)
 
 ## 📧 Email Communication
-![Email](images/email.png)
+![Email](images/email.jpg)
 
 ## 🌐 Web Access
-![Web](images/web.png)
+![Web](images/web.jpg)
+A user successfully accessed the web server using domain name resolution via DNS.
+
+## 🧠 What I Learned
+- Designed a multi branch network architecture with centralized services
+- Configured core services such as DNS, DHCP, FTP, HTTP, and Email servers
+- Gained practical experience with IP addressing and routing between networks
+- Understood how protocols like TCP, UDP, and ICMP work in real scenarios
+- Analyzed packet flow using simulation mode (PDU analysis)
+- Implemented wireless connectivity and ensured communication between devices
 
 ## 👩‍💻 Author
 Betül Ulutürk
